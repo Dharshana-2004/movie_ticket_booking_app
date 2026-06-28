@@ -1,0 +1,130 @@
+.theatre-selection-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.movie-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.movie-strip img {
+  width: 60px;
+  border-radius: 6px;
+}
+
+.movie-strip h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.movie-strip p {
+  margin: 4px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.date-selector {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.date-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 56px;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.date-pill.active {
+  background: #aa3bff;
+  color: #fff;
+  border-color: #aa3bff;
+}
+
+.theatre-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.theatre-card {
+  border: 1px solid #e5e4e7;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+}
+
+.theatre-info h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.theatre-location {
+  margin: 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.theatre-amenities {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0;
+  flex-wrap: wrap;
+}
+
+.amenity-tag {
+  font-size: 11px;
+  background: #f4f3ec;
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: #555;
+}
+
+.theatre-rating {
+  font-size: 13px;
+  color: #444;
+}
+
+.show-timings {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.show-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #aa3bff;
+  color: #aa3bff;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.show-pill:hover {
+  background: #aa3bff;
+  color: #fff;
+}
+
+.no-theatres {
+  text-align: center;
+  color: #888;
+  margin-top: 40px;
+}
